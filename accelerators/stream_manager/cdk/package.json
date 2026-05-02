@@ -26,6 +26,6 @@
     "@aws-cdk/aws-kinesis": "^1.49.1",
     "@aws-cdk/aws-lambda": "^1.49.1",
     "@aws-cdk/core": "^1.49.1",
-    "uuid": "^3.4.0"
+    "uuid": "^14.0.0"
   }
 }
